@@ -115,7 +115,7 @@ def query_openai_chat(prompt, system_prompt=None, model=MODEL_NAME, temperature=
 class AssistantGUI:
     def __init__(self, root):
         self.root = root
-        self.root.title("Luma - Assistente (Protótipo)")
+        self.root.title("Karen - Assistente (Protótipo)")
         self.root.geometry("600x480")
 
         # Top bar: clock and weather placeholder
@@ -163,7 +163,7 @@ class AssistantGUI:
         if speaker == "user":
             self.convo.insert(tk.END, f"Você: {text}\n", "user")
         else:
-            self.convo.insert(tk.END, f"Luma: {text}\n", "assistant")
+            self.convo.insert(tk.END, f"Karen: {text}\n", "assistant")
         self.convo.see(tk.END)
         self.convo.configure(state=tk.DISABLED)
 
