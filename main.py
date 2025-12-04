@@ -59,15 +59,12 @@ def transcribe_audio_from_microphone(timeout=5, phrase_time_limit=10):
 
 def get_location():
     """Obtém cidade + coordenadas via IP (grátis)."""
-    try:
-        data = requests.get("https://ipapi.co/json").json()
-        return {
-            "city": "Curitiba",
-            "lat": -25.4284,
-            "lon": -49.2733
-        }
-    except:
-        return None
+
+    return {
+        "city": "Curitiba",
+        "lat": -25.4284,
+        "lon": -49.2733
+    }
 
 def get_weather():
     loc = get_location()
